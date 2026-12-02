@@ -37,14 +37,14 @@ Lately most of my time goes into AI features that hold up outside a demo. That m
 ## Toolbox
 
 <table>
-  <tr><th align="left">Languages</th><td><img src="https://skillicons.dev/icons?i=py,ts,js,java,c,cpp&theme=dark" height="40" alt="Python, TypeScript, JavaScript, Java, C, C++"></td></tr>
-  <tr><th align="left">Backend</th><td><img src="https://skillicons.dev/icons?i=fastapi,nodejs,express&theme=dark" height="40" alt="FastAPI, Node.js, Express"> &nbsp; SQLAlchemy · Pydantic · REST · OAuth 2.0</td></tr>
-  <tr><th align="left">Frontend</th><td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" height="40" alt="React, Next.js, Tailwind CSS, HTML5, CSS3"></td></tr>
-  <tr><th align="left">Databases</th><td><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark" height="40" alt="PostgreSQL, MongoDB, MySQL"> &nbsp; Alembic migrations</td></tr>
-  <tr><th align="left">AI and data</th><td><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" height="40" alt="scikit-learn"> &nbsp; Claude API · prompt design · model evaluation · NumPy · pandas</td></tr>
-  <tr><th align="left">Testing and tools</th><td><img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman&theme=dark" height="40" alt="Docker, Git, GitHub, Linux, Postman"> &nbsp; pytest · Playwright</td></tr>
+  <tr><th align="left">Languages</th><td>Python · TypeScript · JavaScript · Java · C · C++ · SQL</td></tr>
+  <tr><th align="left">Backend</th><td>FastAPI · Node.js · Express.js · SQLAlchemy · Pydantic · REST APIs · OAuth 2.0</td></tr>
+  <tr><th align="left">Frontend</th><td>React · Next.js · Tailwind CSS · HTML5 · CSS3</td></tr>
+  <tr><th align="left">Databases</th><td>PostgreSQL · MongoDB · MySQL · Alembic migrations</td></tr>
+  <tr><th align="left">AI and data</th><td>Claude API · prompt design · model evaluation · NumPy · pandas · scikit-learn</td></tr>
+  <tr><th align="left">Testing and tools</th><td>pytest · Playwright · Docker · Git · GitHub · Linux · Postman</td></tr>
   <tr><th align="left">Security</th><td>JWT · bcrypt · encryption at rest · role-based access control</td></tr>
-  <tr><th align="left">Also trained in</th><td><img src="https://skillicons.dev/icons?i=cs,dotnet,flutter,dart,firebase,redux,graphql,aws&theme=dark" height="40" alt="C#, .NET, Flutter, Dart, Firebase, Redux, GraphQL, AWS"></td></tr>
+  <tr><th align="left">Also trained in</th><td>C# · .NET · Flutter · Dart · Firebase · Redux · GraphQL · AWS</td></tr>
 </table>
 
 ## How I work
